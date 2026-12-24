@@ -16,6 +16,7 @@ const config: QuartzConfig = {
       ".trash/**",
       "00 - Meta/Templates/**",
       "private/**",
+      "graphify-out/**",
       "**/draft/**",
     ],
 

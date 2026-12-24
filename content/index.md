@@ -125,9 +125,6 @@ PUMA investigates whether autonomous LLM agents can perform practical software p
 **Research Rabbit**
 [https://app.researchrabbit.ai/folder-shares/d8244f17-47f7-4f6c-a589-473876578b54](https://app.researchrabbit.ai/folder-shares/d8244f17-47f7-4f6c-a589-473876578b54)
 
-**Google Drive**
-[https://drive.google.com/drive/folders/1TKbYhYqLIrq7liAPlSF7ztS2Bv0l7vZS?usp=sharing](https://drive.google.com/drive/folders/1TKbYhYqLIrq7liAPlSF7ztS2Bv0l7vZS?usp=sharing)
-
 ---
 
 ## Keywords

@@ -489,10 +489,9 @@ Curated collections for specific project domains.
 | **Phase 8: Scientific Writing** | [Access List](https://discovery.researcher.life/my-library/reading-list/1815898) |
 | **Phase 9: Review Output** | [Access List](https://discovery.researcher.life/my-library/reading-list/1815901) |
 
-#### ResearchRabbit & Storage
+#### ResearchRabbit
 * **ResearchRabbit Map 1:** [Folder Share 1](https://app.researchrabbit.ai/folder-shares/d8244f17-47f7-4f6c-a589-473876578b54)
 * **ResearchRabbit Map 2:** [Folder Share 2](https://app.researchrabbit.ai/folder-shares/b6c00471-2f28-4c66-85f5-ab5399470228)
-* **Google Drive (Full Papers Repo):** [Access PDF Collection](https://drive.google.com/drive/folders/1TKbYhYqLIrq7liAPISF7ztS2Bv0l7vZS?usp=sharing)
 
 ---
 
@@ -501,10 +500,6 @@ Curated collections for specific project domains.
 #### Custom AI Profiles & Spaces
 * **Gemini (PUMA GEM):** [Access Profile](https://gemini.google.com/gem/1h-rxrzZagTsvX59_CGfaoDHjisJ48cz7?usp=sharing)
 * **Perplexity PUMA Space:** [Access Space](https://www.perplexity.ai/spaces/puma-6IpatdqAS_yOxg9j69qvAQ)
-
-#### Research Session Artifacts
-* **Claude (Scientific Ideation Session):** [View Chat Share](https://the LLM platform/share/b3b80d43-d1bd-49ac-a067-53bd3d7c0f93)
-* **ChatGPT (Scientific Ideation Session):** [View Chat Share](https://chatgpt.com/share/69d689d8-2150-8389-ab5d-3500e8c0b930)
 
 ---
 
@@ -1181,7 +1176,7 @@ All files are listed as clickable relative links, organized by folder following 
 - [PT-P2-001-OpenCode-ArchitectureDesign-SDD.md](60%20-%20Resources/61%20Prompts/Phase2-Development/PT-P2-001-OpenCode-ArchitectureDesign-SDD.md)
 - [PT-P2-002-Cursor-Implementation.md](60%20-%20Resources/61%20Prompts/Phase2-Development/PT-P2-002-Cursor-Implementation.md)
 - [PT-P2-003-PromptEngineering-AgentPrompts.md](60%20-%20Resources/61%20Prompts/Phase2-Development/PT-P2-003-PromptEngineering-AgentPrompts.md)
-- [PT-P2-004-AcademicWriting-ThesisChapters.md](60%20-%20Resources/61%20Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md)
+- [PT-P2-004-AcademicWriting-ReportChapters.md](60%20-%20Resources/61%20Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md)
 
 </details>
 

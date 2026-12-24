@@ -1,6 +1,6 @@
 ---
 id: PRF-ANXAG-030
-title: "PRF — Public Google Drive read-only folder of project papers (link-shared, no auth)"
+title: "PRF — Google Drive folder of project papers"
 type: profile-note
 status: draft
 source_unit: ANXAG-030
@@ -9,9 +9,9 @@ tags: [profile-note, puma, online-presence]
 created: 2026-06-15
 ---
 
-# PRF — Public Google Drive read-only folder of project papers (link-shared, no auth)
+# PRF — Google Drive folder of project papers
 
-Public Google Drive read-only folder of project papers (link-shared, no auth): https://drive.google.com/drive/folders/1TKbYhYqLIrq7liAPlSF7ztS2Bv0l7vZS .
+The project keeps its papers in a Google Drive folder. The link is not published in this vault.
 
 > **Source:** PUMA project documentation · **Traceability:** corpus unit `ANXAG-030` · **Confidence:** verified-at-primary-source
 

@@ -164,7 +164,6 @@ Hypothesis check: "Does the evidence in these papers support or
 
 ### Claude (Anthropic)
 - **Best for**: Research synthesis, writing, code, complex analysis
-- **Session**: https://claude.ai/share/b3b80d43-d1bd-49ac-a067-53bd3d7c0f93
 - **Use RCOIF**: Always structure prompts with RCOIF for research tasks
 
 ### Perplexity
@@ -177,14 +176,13 @@ Hypothesis check: "Does the evidence in these papers support or
 - **Best for**: Google Scholar integration, Drive access, multimodal
 
 ### ChatGPT
-- **Session**: https://chatgpt.com/share/69d689d8-2150-8389-ab5d-3500e8c0b930
 - **Best for**: Code generation, structured data processing
 
 ---
 
 ## 8. Google Drive (Papers Repository)
 
-**URL**: https://drive.google.com/drive/folders/1TKbYhYqLIrq7liAPlSF7ztS2Bv0l7vZS  
+**Access**: the link is not published in this vault  
 **Purpose**: Centralized PDF storage for all PUMA papers  
 **Rule**: All PDFs mirrored here for backup and sharing
 

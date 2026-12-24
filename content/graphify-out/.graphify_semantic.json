@@ -6632,7 +6632,7 @@
       "id": "pt_p2_004_academic_writing_thesis_chapters",
       "label": "Academic Writing Prompts for the PUMA Project Report (PT-P2-004)",
       "file_type": "prompt-note",
-      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md",
+      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md",
       "source_location": null,
       "source_url": null,
       "captured_at": "2026-04-07",
@@ -21793,7 +21793,7 @@
       "type": "EXTRACTED",
       "label": "generates_draft_for",
       "confidence_score": 1.0,
-      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md"
+      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md"
     },
     {
       "source": "pt_p2_004_academic_writing_thesis_chapters",
@@ -21801,7 +21801,7 @@
       "type": "EXTRACTED",
       "label": "references",
       "confidence_score": 1.0,
-      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md"
+      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md"
     },
     {
       "source": "pt_p2_004_academic_writing_thesis_chapters",
@@ -21809,7 +21809,7 @@
       "type": "EXTRACTED",
       "label": "references",
       "confidence_score": 1.0,
-      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md"
+      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md"
     },
     {
       "source": "pt_p2_004_academic_writing_thesis_chapters",
@@ -21817,7 +21817,7 @@
       "type": "EXTRACTED",
       "label": "categorized_in",
       "confidence_score": 1.0,
-      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md"
+      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md"
     },
     {
       "source": "pt_claude_rcoif_research",
@@ -21873,7 +21873,7 @@
       "type": "INFERRED",
       "label": "uses_same_methodology",
       "confidence_score": 0.85,
-      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ThesisChapters.md"
+      "source_file": "60 - Resources/61 Prompts/Phase2-Development/PT-P2-004-AcademicWriting-ReportChapters.md"
     },
     {
       "source": "moc_llm_benchmarks_pm_ai",
